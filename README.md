@@ -2,6 +2,10 @@
 
 A browser extension for recording and playing back UI interactions. Useful for creating demos, testing workflows, or documenting user flows.
 
+Very early demo recording (this is from the first version with no controls)
+
+https://github.com/user-attachments/assets/60032f56-2450-4bde-9f96-d1bfa1e8552e
+
 ## Installation
 
 1. Clone this repo
