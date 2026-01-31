@@ -1,0 +1,4 @@
+- click: #cmd-input
+- type: #cmd-input "add This is a task<ENTER>"
+- type: #cmd-input "a This is a task with a project p:project<ENTER>"
+- type: #cmd-input "a Projects have autocomplete p:p<TAB><ENTER>"
